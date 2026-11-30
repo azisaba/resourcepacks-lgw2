@@ -1197,6 +1197,7 @@
 		{"predicate": {"custom_model_data":    1191}, "model":"item/weapons/sairuidrone"},
 		{"predicate": {"custom_model_data":    1192}, "model":"item/weapons/frag_grenade"},
 		{"predicate": {"custom_model_data":    1193}, "model":"item/weapons/nc_railgunplus3_shibadaifuku"},
+		{"predicate": {"custom_model_data":    1194}, "model":"item/weapons/nc_fx05_ukanomi712"},
 		
 
 		
