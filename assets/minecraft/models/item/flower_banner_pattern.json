@@ -1198,6 +1198,9 @@
 		{"predicate": {"custom_model_data":    1192}, "model":"item/weapons/frag_grenade"},
 		{"predicate": {"custom_model_data":    1193}, "model":"item/weapons/nc_railgunplus3_shibadaifuku"},
 		{"predicate": {"custom_model_data":    1194}, "model":"item/weapons/nc_fx05_ukanomi712"},
+		{"predicate": {"custom_model_data":    1195}, "model":"item/weapons/rfb"},
+		{"predicate": {"custom_model_data":    1196}, "model":"item/weapons/avt40"},
+		{"predicate": {"custom_model_data":    1197}, "model":"item/weapons/pp9klin"},
 		
 
 		
