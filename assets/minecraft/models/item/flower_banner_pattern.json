@@ -1201,6 +1201,10 @@
 		{"predicate": {"custom_model_data":    1195}, "model":"item/weapons/rfb"},
 		{"predicate": {"custom_model_data":    1196}, "model":"item/weapons/avt40"},
 		{"predicate": {"custom_model_data":    1197}, "model":"item/weapons/pp9klin"},
+		{"predicate": {"custom_model_data":    1198}, "model":"item/weapons/bellgunbell"},
+		{"predicate": {"custom_model_data":    1199}, "model":"item/weapons/bellgunxmas"},
+		{"predicate": {"custom_model_data":    1200}, "model":"item/weapons/bellgunholy"},
+		{"predicate": {"custom_model_data":    1201}, "model":"item/weapons/presentdrone"},
 		
 
 		
