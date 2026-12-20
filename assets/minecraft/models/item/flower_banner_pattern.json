@@ -1208,7 +1208,10 @@
 		{"predicate": {"custom_model_data":    1202}, "model":"item/weapons/phoenichika_animaion"},
 		{"predicate": {"custom_model_data":    1203}, "model":"item/weapons/throwingknife_hs_crystal_chandelier"},
 		{"predicate": {"custom_model_data":    1204}, "model":"item/weapons/throwingknife_bs_glacies_stratum"},
-		
+		{"predicate": {"custom_model_data":    1205}, "model":"item/weapons/m4a1_gold"},
+		{"predicate": {"custom_model_data":    1206}, "model":"item/weapons/ice_katana"},
+		{"predicate": {"custom_model_data":    1207}, "model":"item/weapons/galil_chrismas"},
+		{"predicate": {"custom_model_data":    1208}, "model":"item/weapons/xmas_pre_healbox"},
 
 		
 		
