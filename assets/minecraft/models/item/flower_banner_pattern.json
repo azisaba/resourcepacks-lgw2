@@ -1205,6 +1205,7 @@
 		{"predicate": {"custom_model_data":    1199}, "model":"item/weapons/bellgunxmas"},
 		{"predicate": {"custom_model_data":    1200}, "model":"item/weapons/bellgunholy"},
 		{"predicate": {"custom_model_data":    1201}, "model":"item/weapons/presentdrone"},
+		{"predicate": {"custom_model_data":    1202}, "model":"item/weapons/phoenichika_animaion"},
 		
 
 		
