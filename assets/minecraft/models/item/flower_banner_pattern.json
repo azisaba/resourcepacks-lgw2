@@ -1213,6 +1213,7 @@
 		{"predicate": {"custom_model_data":    1207}, "model":"item/weapons/galil_chrismas"},
 		{"predicate": {"custom_model_data":    1208}, "model":"item/weapons/xmas_pre_healbox"},
 		{"predicate": {"custom_model_data":    1209}, "model":"item/weapons/black_santaclaus"},
+		{"predicate": {"custom_model_data":    1210}, "model":"item/weapons/present_cat"},
 
 
 		
