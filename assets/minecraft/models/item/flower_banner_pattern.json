@@ -1214,6 +1214,12 @@
 		{"predicate": {"custom_model_data":    1208}, "model":"item/weapons/xmas_pre_healbox"},
 		{"predicate": {"custom_model_data":    1209}, "model":"item/weapons/black_santaclaus"},
 		{"predicate": {"custom_model_data":    1210}, "model":"item/weapons/present_cat"},
+		{"predicate": {"custom_model_data":    1211}, "model":"item/weapons/type89_winter"},
+		{"predicate": {"custom_model_data":    1212}, "model":"item/weapons/rpk16_winter"},
+		{"predicate": {"custom_model_data":    1213}, "model":"item/weapons/ppsh41_winter"},
+		{"predicate": {"custom_model_data":    1214}, "model":"item/weapons/volk"},
+		{"predicate": {"custom_model_data":    1215}, "model":"item/weapons/reinder"},
+		{"predicate": {"custom_model_data":    1216}, "model":"item/weapons/minebeap9"},
 
 
 		
