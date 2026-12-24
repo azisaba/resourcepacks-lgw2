@@ -1220,6 +1220,10 @@
 		{"predicate": {"custom_model_data":    1214}, "model":"item/weapons/volk"},
 		{"predicate": {"custom_model_data":    1215}, "model":"item/weapons/reinder"},
 		{"predicate": {"custom_model_data":    1216}, "model":"item/weapons/minebeap9"},
+		{"predicate": {"custom_model_data":    1217}, "model":"item/weapons/karambit64x"},
+		{"predicate": {"custom_model_data":    1218}, "model":"item/weapons/karambit64x_r"},
+		{"predicate": {"custom_model_data":    1219}, "model":"item/weapons/karamibt64xxmas"},
+		{"predicate": {"custom_model_data":    1220}, "model":"item/weapons/karambit64xxmas_r"},
 
 
 		
