@@ -1224,6 +1224,11 @@
 		{"predicate": {"custom_model_data":    1218}, "model":"item/weapons/karambit64x_r"},
 		{"predicate": {"custom_model_data":    1219}, "model":"item/weapons/karambit64xxmas"},
 		{"predicate": {"custom_model_data":    1220}, "model":"item/weapons/karambit64xxmas_r"},
+		{"predicate": {"custom_model_data":    1221}, "model":"item/weapons/treasurerifle12"},
+		{"predicate": {"custom_model_data":    1222}, "model":"item/weapons/xmas95"},
+		{"predicate": {"custom_model_data":    1223}, "model":"item/weapons/icestorm9"},
+		{"predicate": {"custom_model_data":    1224}, "model":"item/weapons/xmaspresent60"},
+		{"predicate": {"custom_model_data":    1225}, "model":"item/weapons/dsr1dreamcatcher"},
 
 
 		
