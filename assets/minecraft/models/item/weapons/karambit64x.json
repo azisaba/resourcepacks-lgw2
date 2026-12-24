@@ -1,0 +1,38 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"parent": "item/handheld",
+	"textures": {
+		"layer0": "karambit64x"
+	},
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [-180, 90, -180],
+			"translation": [-0.25, -3, -0.5],
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [-180, -90, 180],
+			"translation": [-0.25, -3, -0.5],
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"firstperson_righthand": {
+			"rotation": [42, 104, 0],
+			"translation": [0, 5.75, 0],
+			"scale": [0.65, 0.65, 0.65]
+		},
+		"firstperson_lefthand": {
+			"rotation": [42, -76, 0],
+			"translation": [0, 5.75, 0],
+			"scale": [0.65, 0.65, 0.65]
+		},
+		"ground": {
+			"rotation": [90, 0, 0],
+			"translation": [0, -1, 0]
+		},
+		"head": {
+			"rotation": [90, 0, 0],
+			"translation": [0, 7, 0]
+		}
+	}
+}
