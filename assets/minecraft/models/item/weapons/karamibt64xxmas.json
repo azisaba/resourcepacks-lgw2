@@ -3,7 +3,7 @@
 	"credit": "Made with Blockbench",
 	"parent": "item/handheld",
 	"textures": {
-		"layer0": "karamibt64xxmas"
+		"layer0": "item/karamibt64xxmas"
 	},
 	"display": {
 		"thirdperson_righthand": {
