@@ -1229,6 +1229,10 @@
 		{"predicate": {"custom_model_data":    1223}, "model":"item/weapons/icestorm9"},
 		{"predicate": {"custom_model_data":    1224}, "model":"item/weapons/xmaspresent60"},
 		{"predicate": {"custom_model_data":    1225}, "model":"item/weapons/dsr1dreamcatcher"},
+		{"predicate": {"custom_model_data":    1226}, "model":"item/weapons/scorpionevo3_if"},
+		{"predicate": {"custom_model_data":    1227}, "model":"item/weapons/mk14ebr_zi"},
+		{"predicate": {"custom_model_data":    1228}, "model":"item/weapons/m134_qf"},
+
 
 
 		
