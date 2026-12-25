@@ -1232,6 +1232,7 @@
 		{"predicate": {"custom_model_data":    1226}, "model":"item/weapons/scorpionevo3_if"},
 		{"predicate": {"custom_model_data":    1227}, "model":"item/weapons/mk14ebr_zi"},
 		{"predicate": {"custom_model_data":    1228}, "model":"item/weapons/m134_qf"},
+		{"predicate": {"custom_model_data":    1229}, "model":"item/weapons/mikanseijin"},
 
 
 
