@@ -1238,6 +1238,9 @@
 		{"predicate": {"custom_model_data":    1232}, "model":"item/weapons/aks74u_bc"},
 		{"predicate": {"custom_model_data":    1233}, "model":"item/weapons/mosinnagant_wn"},
 		{"predicate": {"custom_model_data":    1234}, "model":"item/weapons/berettam92f_the_third_sheep"},
+		{"predicate": {"custom_model_data":    1235}, "model":"item/weapons/chrisreeve_secondcome"},
+		{"predicate": {"custom_model_data":    1236}, "model":"item/weapons/smg11_coldsong_end"},
+		{"predicate": {"custom_model_data":    1237}, "model":"item/weapons/xm25_shatteredcrystalline"},
 
 		
 		
