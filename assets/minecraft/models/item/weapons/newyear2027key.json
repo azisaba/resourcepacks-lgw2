@@ -19,12 +19,12 @@
 		},
 		"firstperson_righthand": {
 			"rotation": [0, -109, -110],
-			"translation": [6.5, 3.5, -3],
+			"translation": [6, 4.25, -2.5],
 			"scale": [0.6, 0.6, 0.6]
 		},
 		"firstperson_lefthand": {
 			"rotation": [0, 71, 110],
-			"translation": [6.5, 3.5, -3],
+			"translation": [6, 4.25, -2.5],
 			"scale": [0.6, 0.6, 0.6]
 		},
 		"ground": {
