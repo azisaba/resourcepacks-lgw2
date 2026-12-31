@@ -1237,8 +1237,7 @@
 		{"predicate": {"custom_model_data":    1231}, "model":"item/weapons/hkmg36_wa"},
 		{"predicate": {"custom_model_data":    1232}, "model":"item/weapons/aks74u_bc"},
 		{"predicate": {"custom_model_data":    1233}, "model":"item/weapons/mosinnagant_wn"},
-
-
+		{"predicate": {"custom_model_data":    1234}, "model":"item/weapons/berettam92f_the_third_sheep"},
 
 		
 		
