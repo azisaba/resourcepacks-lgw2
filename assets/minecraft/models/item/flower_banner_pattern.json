@@ -1242,6 +1242,7 @@
 		{"predicate": {"custom_model_data":    1236}, "model":"item/weapons/smg11_coldsong_end"},
 		{"predicate": {"custom_model_data":    1237}, "model":"item/weapons/xm25_shatteredcrystalline"},
 		{"predicate": {"custom_model_data":    1238}, "model":"item/weapons/yokai_bc"},
+		{"predicate": {"custom_model_data":    1239}, "model":"item/weapons/tentaclecell_fi"},
 
 		
 		
