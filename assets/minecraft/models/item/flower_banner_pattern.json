@@ -1245,6 +1245,7 @@
 		{"predicate": {"custom_model_data":    1239}, "model":"item/weapons/tentaclecell_fi"},
 		{"predicate": {"custom_model_data":    1240}, "model":"item/weapons/dynamite_angel"},
 		{"predicate": {"custom_model_data":    1241}, "model":"item/weapons/dynamite_angel_projectile"},
+		{"predicate": {"custom_model_data":    1242}, "model":"item/weapons/mp7destineyforge"},
 
 		
 		
